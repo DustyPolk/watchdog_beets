@@ -1,0 +1,9 @@
+setup.py
+src/beets_watcher.egg-info/PKG-INFO
+src/beets_watcher.egg-info/SOURCES.txt
+src/beets_watcher.egg-info/dependency_links.txt
+src/beets_watcher.egg-info/top_level.txt
+src/cli/__init__.py
+src/models/__init__.py
+src/models/monitored_file.py
+src/services/__init__.py
